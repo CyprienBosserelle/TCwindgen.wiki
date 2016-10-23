@@ -38,3 +38,5 @@
     ncoutputfile = test.nc ;
     Delft3Dout =; #NO file extension here 3 files will be created *.amu, *.amv, *.amp
     SWANout =;
+
+# Explenations
