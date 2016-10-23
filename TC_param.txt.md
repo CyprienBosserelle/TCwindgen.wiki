@@ -1,4 +1,4 @@
-# tets
+# Example
     # TCWinGen parameter file v0.0
     # Instruction on how to use this file:
     # Only one parameter per line
