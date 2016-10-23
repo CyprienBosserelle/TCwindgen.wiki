@@ -1,14 +1,14 @@
 # tets
-`# TCWinGen parameter file v0.0
-# Instruction on how to use this file:
-# Only one parameter per line
-# parameter name should be followed by a space then an equal sign,
-# than teh parameter value and a semicolomn at the end of the value
-# Just like this : parameter = -999.9;
-# or : someparamterter = my string file name;
-# Comments are allowed after the semi-column
-
-# parameters can be in any order and empty lines are fine
+    # TCWinGen parameter file v0.0
+    # Instruction on how to use this file:
+    # Only one parameter per line
+    # parameter name should be followed by a space then an equal sign,
+    # than teh parameter value and a semicolomn at the end of the value
+    # Just like this : parameter = -999.9;
+    # or : someparamterter = my string file name;
+    # Comments are allowed after the semi-column
+    
+    # parameters can be in any order and empty lines are fine
 
 #to comment a parameter name do it like this: parameter# = -999.9;
 
